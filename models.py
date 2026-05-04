@@ -1,4 +1,4 @@
-from sqlalchemy import  Column, Integer, String, Boolean, Date
+from sqlalchemy import Column, Integer, String, Boolean, Date
 from database import Base
 
 class Usuario(Base):
@@ -10,5 +10,4 @@ class Usuario(Base):
     email = Column(String, unique=True)
     fecha_nacimiento = Column(Date)
     activo = Column(Boolean, default=True)
-
-
+    password = Column(String)
